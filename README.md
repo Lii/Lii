@@ -32,6 +32,7 @@
 
 ## Featured
 
+- [snip](https://github.com/Lii/snip) - Self-hosted URL shortener with click counts: a web page, a JSON API and a SQLite database.
 - [ts-utils](https://github.com/Lii/ts-utils) - Small, typed utility functions for TypeScript projects, with no dependencies.
 - [envguard](https://github.com/Lii/envguard) - Typed, validated environment variables for Node.js, checked once at startup.
 - [md-toc](https://github.com/Lii/md-toc) - Table of contents generator for Markdown files, with GitHub-style anchors.

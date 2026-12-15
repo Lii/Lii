@@ -33,6 +33,7 @@
 ## Featured
 
 - [tally](https://github.com/Lii/tally) - Invoicing for small businesses: clients, invoices with tax, payment tracking and printable invoices.
+- [slots](https://github.com/Lii/slots) - Appointment booking for small businesses, with live availability and double-booking protection.
 - [snip](https://github.com/Lii/snip) - Self-hosted URL shortener with click counts: a web page, a JSON API and a SQLite database.
 - [ts-utils](https://github.com/Lii/ts-utils) - Small, typed utility functions for TypeScript projects, with no dependencies.
 - [envguard](https://github.com/Lii/envguard) - Typed, validated environment variables for Node.js, checked once at startup.

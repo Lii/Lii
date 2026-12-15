@@ -1,10 +1,6 @@
 <div align="center">
 
-# Lii
-
-**Full-Stack Developer**
-
-*Clean interfaces. Solid backends. Shipped with care.*
+<img src="assets/banner.svg" alt="Lii, Full-Stack Developer, California" width="100%">
 
 ![Status](https://img.shields.io/badge/Open_to_work-D4AF5F?style=for-the-badge&labelColor=0A0A0C)
 ![Focus](https://img.shields.io/badge/Web_Applications-0A0A0C?style=for-the-badge)
@@ -14,30 +10,32 @@
 
 ---
 
-### About
+## About me
 
-I build web applications end to end: the interface people touch, the API behind it, and the database underneath. I care about readable code, fast pages, and details that make a product feel finished.
-
-### Toolkit
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0A0A0C?style=flat-square&logo=typescript&logoColor=D4AF5F)
-![React](https://img.shields.io/badge/React-0A0A0C?style=flat-square&logo=react&logoColor=D4AF5F)
-![Next.js](https://img.shields.io/badge/Next.js-0A0A0C?style=flat-square&logo=nextdotjs&logoColor=D4AF5F)
-![Node.js](https://img.shields.io/badge/Node.js-0A0A0C?style=flat-square&logo=nodedotjs&logoColor=D4AF5F)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A0A0C?style=flat-square&logo=postgresql&logoColor=D4AF5F)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0A0A0C?style=flat-square&logo=tailwindcss&logoColor=D4AF5F)
-![Git](https://img.shields.io/badge/Git-0A0A0C?style=flat-square&logo=git&logoColor=D4AF5F)
-
-### How I work
-
-- **Design-minded.** Layout, spacing and motion get the same attention as logic.
-- **Typed and tested.** Strict TypeScript, clear boundaries, tests where they pay off.
-- **Performance first.** Lean bundles, fast first paint, accessible by default.
+- I'm Lii, a full-stack developer based in California.
+- I build web applications end to end: the interface, the API behind it, and the database underneath.
+- I care about readable code, fast pages, and details that make a product feel finished.
 
 ---
 
-<div align="center">
+## Technologies & tools
 
-*Open to full-time and contract roles. Reach me through GitHub.*
+- <img src="https://cdn.simpleicons.org/typescript/D4AF5F" height="16" alt=""> **TypeScript** - Strict types across the front end and the API, so mistakes surface before runtime.
+- <img src="https://cdn.simpleicons.org/react/D4AF5F" height="16" alt=""> **React** - Component-driven interfaces with clear state and accessible markup.
+- <img src="https://cdn.simpleicons.org/nextdotjs/D4AF5F" height="16" alt=""> **Next.js** - Server rendering and routing for pages that load fast.
+- <img src="https://cdn.simpleicons.org/nodedotjs/D4AF5F" height="16" alt=""> **Node.js** - APIs and background jobs behind the interface.
+- <img src="https://cdn.simpleicons.org/postgresql/D4AF5F" height="16" alt=""> **PostgreSQL** - Relational schemas, migrations and queries that stay quick.
+- <img src="https://cdn.simpleicons.org/tailwindcss/D4AF5F" height="16" alt=""> **Tailwind CSS** - Consistent spacing, type and color without stylesheet sprawl.
+- <img src="https://cdn.simpleicons.org/git/D4AF5F" height="16" alt=""> **Git** - Small pull requests with a readable history.
 
-</div>
+---
+
+## Featured
+
+- [ts-utils](https://github.com/Lii/ts-utils) - Small, typed utility functions for TypeScript projects, with no dependencies.
+
+---
+
+## Get in touch
+
+Open to full-time and contract roles. Reach me through GitHub.

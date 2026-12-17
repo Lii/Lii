@@ -18,19 +18,19 @@
     <td><a href="https://github.com/Lii/shiftly"><img src="assets/card-shiftly.svg" alt="shiftly: staff rota solver, live demo" width="420"></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Lii/runway"><img src="assets/card-runway.svg" alt="runway: cash flow forecast, live demo" width="420"></a></td>
+    <td><a href="https://github.com/Lii/gateway"><img src="assets/card-gateway.svg" alt="gateway: LLM API gateway" width="420"></a></td>
     <td><a href="https://github.com/Lii/nearest"><img src="assets/card-nearest.svg" alt="nearest: vector database" width="420"></a></td>
   </tr>
   <tr>
+    <td><a href="https://github.com/Lii/runway"><img src="assets/card-runway.svg" alt="runway: cash flow forecast, live demo" width="420"></a></td>
     <td><a href="https://github.com/Lii/tally"><img src="assets/card-tally.svg" alt="tally: invoicing with an MCP server" width="420"></a></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Lii/relay"><img src="assets/card-relay.svg" alt="relay: durable job queue" width="420"></a></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/Lii/flags"><img src="assets/card-flags.svg" alt="flags: feature flags" width="420"></a></td>
-    <td><a href="https://github.com/Lii/ledger"><img src="assets/card-ledger.svg" alt="ledger: double-entry accounting" width="420"></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Lii/slots"><img src="assets/card-slots.svg" alt="slots: booking" width="420"></a></td>
+    <td><a href="https://github.com/Lii/ledger"><img src="assets/card-ledger.svg" alt="ledger: double-entry accounting" width="420"></a></td>
     <td><a href="https://github.com/Lii/pulse"><img src="assets/card-pulse.svg" alt="pulse: uptime monitoring" width="420"></a></td>
   </tr>
 </table>
@@ -68,6 +68,8 @@
 <p align="center"><sub>ALSO ON THE BENCH</sub></p>
 
 <p align="center">
+  <a href="https://github.com/Lii/slots"><b>slots</b></a> &nbsp;·&nbsp; appointment booking with double-booking protection
+  <br>
   <a href="https://github.com/Lii/lexi"><b>lexi</b></a> &nbsp;·&nbsp; full-text search with BM25 ranking and phrase queries
   <br>
   <a href="https://github.com/Lii/snip"><b>snip</b></a> &nbsp;·&nbsp; a self-hosted link shortener with click counts

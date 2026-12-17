@@ -1,48 +1,68 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" alt="Lii. Software for the businesses that keep the lights on." width="100%">
+</p>
 
-<img src="assets/banner.svg" alt="Lii, Full-Stack Developer, California" width="100%">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Lii&label=PROFILE%20VIEWS&color=d4b05e&style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/badge/OPEN_TO-ROLES-d4b05e?style=for-the-badge&labelColor=0a0a0c" alt="Open to roles">
+  <img src="https://img.shields.io/badge/BASED_IN-CALIFORNIA-0a0a0c?style=for-the-badge&labelColor=0a0a0c" alt="Based in California">
+</p>
 
-![Status](https://img.shields.io/badge/Open_to_work-D4AF5F?style=for-the-badge&labelColor=0A0A0C)
-![Focus](https://img.shields.io/badge/Web_Applications-0A0A0C?style=for-the-badge)
-![Remote](https://img.shields.io/badge/Remote_friendly-0A0A0C?style=for-the-badge)
+<br>
 
-</div>
+<p align="center"><sub>SELECTED WORK</sub></p>
 
----
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/Lii/tally"><img src="assets/card-tally.svg" alt="tally: invoicing" width="420"></a></td>
+    <td><a href="https://github.com/Lii/slots"><img src="assets/card-slots.svg" alt="slots: booking" width="420"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Lii/pulse"><img src="assets/card-pulse.svg" alt="pulse: uptime monitoring" width="420"></a></td>
+    <td><a href="https://github.com/Lii/lexi"><img src="assets/card-lexi.svg" alt="lexi: search engine" width="420"></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="https://github.com/Lii/snip"><img src="assets/card-snip.svg" alt="snip: link shortener" width="420"></a></td>
+  </tr>
+</table>
 
-## About me
+<br>
 
-- I'm Lii, a full-stack developer based in California.
-- I build web applications end to end: the interface, the API behind it, and the database underneath.
-- I care about readable code, fast pages, and details that make a product feel finished.
+<p align="center"><sub>HOW I BUILD</sub></p>
 
----
+<table align="center">
+  <tr>
+    <td width="33%" valign="top"><b>Correct before clever</b><br><sub>Money in integer cents. Bookings re-checked inside a transaction. The edge cases are the product.</sub></td>
+    <td width="33%" valign="top"><b>Proven, not promised</b><br><sub>Every project ships with tests and CI. Races, timeouts and bad input are tested, not hoped about.</sub></td>
+    <td width="33%" valign="top"><b>Small on purpose</b><br><sub>No runtime dependencies where the platform will do. Less to audit, less to break, more to read.</sub></td>
+  </tr>
+</table>
 
-## Technologies & tools
+<br>
 
-- <img src="https://cdn.simpleicons.org/typescript/D4AF5F" height="16" alt=""> **TypeScript** - Strict types across the front end and the API, so mistakes surface before runtime.
-- <img src="https://cdn.simpleicons.org/react/D4AF5F" height="16" alt=""> **React** - Component-driven interfaces with clear state and accessible markup.
-- <img src="https://cdn.simpleicons.org/nextdotjs/D4AF5F" height="16" alt=""> **Next.js** - Server rendering and routing for pages that load fast.
-- <img src="https://cdn.simpleicons.org/nodedotjs/D4AF5F" height="16" alt=""> **Node.js** - APIs and background jobs behind the interface.
-- <img src="https://cdn.simpleicons.org/postgresql/D4AF5F" height="16" alt=""> **PostgreSQL** - Relational schemas, migrations and queries that stay quick.
-- <img src="https://cdn.simpleicons.org/tailwindcss/D4AF5F" height="16" alt=""> **Tailwind CSS** - Consistent spacing, type and color without stylesheet sprawl.
-- <img src="https://cdn.simpleicons.org/git/D4AF5F" height="16" alt=""> **Git** - Small pull requests with a readable history.
+<p align="center"><sub>TOOLKIT</sub></p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0a0a0c?style=for-the-badge&logo=typescript&logoColor=d4b05e" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-0a0a0c?style=for-the-badge&logo=nodedotjs&logoColor=d4b05e" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-0a0a0c?style=for-the-badge&logo=sqlite&logoColor=d4b05e" alt="SQLite">
+  <img src="https://img.shields.io/badge/HTML_%26_CSS-0a0a0c?style=for-the-badge&logo=html5&logoColor=d4b05e" alt="HTML and CSS">
+  <img src="https://img.shields.io/badge/GitHub_Actions-0a0a0c?style=for-the-badge&logo=githubactions&logoColor=d4b05e" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Git-0a0a0c?style=for-the-badge&logo=git&logoColor=d4b05e" alt="Git">
+</p>
 
-## Featured
+<br>
 
-- [tally](https://github.com/Lii/tally) - Invoicing for small businesses: clients, invoices with tax, payment tracking and printable invoices.
-- [slots](https://github.com/Lii/slots) - Appointment booking for small businesses, with live availability and double-booking protection.
-- [pulse](https://github.com/Lii/pulse) - Uptime monitor with a status page: scheduled checks, response times and 24-hour history.
-- [lexi](https://github.com/Lii/lexi) - Full-text search engine from scratch: inverted index, BM25 ranking, phrase queries and highlighted snippets.
-- [snip](https://github.com/Lii/snip) - Self-hosted URL shortener with click counts: a web page, a JSON API and a SQLite database.
-- [ts-utils](https://github.com/Lii/ts-utils) - Small, typed utility functions for TypeScript projects, with no dependencies.
-- [envguard](https://github.com/Lii/envguard) - Typed, validated environment variables for Node.js, checked once at startup.
-- [md-toc](https://github.com/Lii/md-toc) - Table of contents generator for Markdown files, with GitHub-style anchors.
+<p align="center"><sub>ALSO ON THE BENCH</sub></p>
 
----
+<p align="center">
+  <a href="https://github.com/Lii/envguard"><b>envguard</b></a> &nbsp;·&nbsp; typed, validated environment variables
+  <br>
+  <a href="https://github.com/Lii/md-toc"><b>md-toc</b></a> &nbsp;·&nbsp; tables of contents for Markdown
+  <br>
+  <a href="https://github.com/Lii/ts-utils"><b>ts-utils</b></a> &nbsp;·&nbsp; small, typed helpers
+</p>
 
-## Get in touch
+<br>
 
-Open to full-time and contract roles. Reach me through GitHub.
+<p align="center"><sub>Open to full-time and contract roles. Reach me through GitHub.</sub></p>

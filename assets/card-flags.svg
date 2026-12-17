@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" width="480" height="214" role="img" aria-label="flags: Feature flags with sticky rollouts, targeting rules, an audit log and live SDK updates.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E3A1"/><stop offset=".45" stop-color="#D4B05E"/><stop offset=".75" stop-color="#9E7530"/><stop offset="1" stop-color="#E8CC82"/></linearGradient><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18171A"/><stop offset="1" stop-color="#0A0A0C"/></linearGradient></defs>
+<rect x="1" y="1" width="478" height="212" rx="14" fill="url(#c)" stroke="#2A2926"/>
+<rect x="1" y="1" width="478" height="3" rx="1.5" fill="url(#g)"/>
+<g transform="translate(418 58)" fill="none" stroke="url(#g)" stroke-width="1.6"><rect x="-26" y="-12" width="52" height="24" rx="12"/><circle cx="12" cy="0" r="8"/></g>
+<text x="28" y="52" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="3" fill="#D4B05E">DEVOPS</text>
+<text x="28" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#F1ECDF">flags</text>
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9A958A"><text x="28" y="122">Feature flags with sticky rollouts, targeting</text><text x="28" y="144">rules, an audit log and live SDK updates.</text></g>
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#D9D4C7"><rect x="28" y="166" width="98" height="24" rx="12" fill="none" stroke="#D4B05E" stroke-opacity=".55"/><text x="77" y="182" text-anchor="middle">TypeScript</text><rect x="134" y="166" width="158.79999999999998" height="24" rx="12" fill="none" stroke="#D4B05E" stroke-opacity=".55"/><text x="213.39999999999998" y="182" text-anchor="middle">Server-sent events</text><rect x="300.79999999999995" y="166" width="105.6" height="24" rx="12" fill="none" stroke="#D4B05E" stroke-opacity=".55"/><text x="353.59999999999997" y="182" text-anchor="middle">MurmurHash3</text></g>
+</svg>

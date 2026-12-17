@@ -15,16 +15,19 @@
 <table align="center">
   <tr>
     <td><a href="https://github.com/Lii/tally"><img src="assets/card-tally.svg" alt="tally: invoicing" width="420"></a></td>
+    <td><a href="https://github.com/Lii/runway"><img src="assets/card-runway.svg" alt="runway: cash flow forecast, live demo" width="420"></a></td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/Lii/slots"><img src="assets/card-slots.svg" alt="slots: booking" width="420"></a></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/Lii/pulse"><img src="assets/card-pulse.svg" alt="pulse: uptime monitoring" width="420"></a></td>
-    <td><a href="https://github.com/Lii/lexi"><img src="assets/card-lexi.svg" alt="lexi: search engine" width="420"></a></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><a href="https://github.com/Lii/snip"><img src="assets/card-snip.svg" alt="snip: link shortener" width="420"></a></td>
+    <td><a href="https://github.com/Lii/lexi"><img src="assets/card-lexi.svg" alt="lexi: search engine" width="420"></a></td>
+    <td><a href="https://github.com/Lii/snip"><img src="assets/card-snip.svg" alt="snip: link shortener" width="420"></a></td>
   </tr>
 </table>
+
+<p align="center"><sub><a href="https://lii.github.io/runway/">Try runway live</a> &nbsp;·&nbsp; tally speaks MCP, so AI assistants can work with its invoices</sub></p>
 
 <br>
 
@@ -44,6 +47,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-0a0a0c?style=for-the-badge&logo=typescript&logoColor=d4b05e" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-0a0a0c?style=for-the-badge&logo=react&logoColor=d4b05e" alt="React">
   <img src="https://img.shields.io/badge/Node.js-0a0a0c?style=for-the-badge&logo=nodedotjs&logoColor=d4b05e" alt="Node.js">
   <img src="https://img.shields.io/badge/SQLite-0a0a0c?style=for-the-badge&logo=sqlite&logoColor=d4b05e" alt="SQLite">
   <img src="https://img.shields.io/badge/HTML_%26_CSS-0a0a0c?style=for-the-badge&logo=html5&logoColor=d4b05e" alt="HTML and CSS">

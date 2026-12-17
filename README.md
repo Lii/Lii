@@ -68,6 +68,10 @@
 <p align="center"><sub>ALSO ON THE BENCH</sub></p>
 
 <p align="center">
+  <a href="https://github.com/Lii/stockroom"><b>stockroom</b></a> &nbsp;·&nbsp; inventory with FIFO costing, expiry dates and a demand-forecasting reorder plan
+  <br>
+  <a href="https://github.com/Lii/diffy"><b>diffy</b></a> &nbsp;·&nbsp; diff, patch and three-way merge, compatible with GNU diff
+  <br>
   <a href="https://github.com/Lii/slots"><b>slots</b></a> &nbsp;·&nbsp; appointment booking with double-booking protection
   <br>
   <a href="https://github.com/Lii/lexi"><b>lexi</b></a> &nbsp;·&nbsp; full-text search with BM25 ranking and phrase queries
